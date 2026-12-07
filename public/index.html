@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QDEX Agency — технологии для бизнеса</title>
+<meta name="description" content="QDEX Agency разрабатывает CRM, AI-ассистентов и чат-ботов, автоматизирует процессы и интегрирует сервисы.">
+<meta name="theme-color" content="#f5f5f2">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<div class="shell">
+<header class="header">
+  <a class="brand" href="#top" aria-label="QDEX Agency — на главную"><img src="assets/logo.svg" alt="QDEX"><span>TECHNOLOGY<br>AGENCY</span></a>
+  <nav aria-label="Навигация"><a href="#services">Услуги</a><a href="#cases">Кейсы</a><a href="#process">Как работаем</a><a href="#faq">Вопросы</a></nav>
+  <a class="button button-outline" href="#contact">Обсудить проект <span class="arrow" aria-hidden="true"></span></a>
+</header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow"><i></i> Технологическое агентство</p>
+    <h1 id="hero-title">Технологии<br>под задачи<br><em>бизнеса.</em></h1>
+    <p class="hero-description">Внедряем CRM, создаём AI-ассистентов и автоматизируем процессы, на которые у вашей команды уходит время.</p>
+    <a class="button button-cyan" href="#contact">Обсудить проект <span class="arrow" aria-hidden="true"></span></a>
+  </div>
+  <section class="case-panel" id="cases" aria-labelledby="cases-title">
+    <header class="case-header">
+      <h2 class="eyebrow" id="cases-title"><i></i> Кейсы QDEX</h2>
+      <div class="case-controls" hidden>
+        <span class="case-count" aria-live="polite" aria-atomic="true">01 / 02</span>
+        <button type="button" class="case-prev" aria-label="Предыдущий кейс">←</button>
+        <button type="button" class="case-next" aria-label="Следующий кейс">→</button>
+      </div>
+    </header>
+    <div class="case-slides">
+      <article class="case-slide">
+        <figure><img src="assets/autoservice.webp" alt="Визуализация CRM автосервиса на ноутбуке и смартфоне" width="414" height="362"><figcaption>Визуализация интерфейса</figcaption></figure>
+        <h3>CRM для автосервиса</h3>
+        <p>Оцифровали клиентскую базу и разработали CRM с быстрым поиском и историей обслуживания.</p>
+        <p class="case-result"><strong>Результат</strong> Команда ведёт записи и историю клиентов в одной системе. Данные доступны с телефона и компьютера.</p>
+      </article>
+      <article class="case-slide">
+        <figure><img src="assets/manufacturing.webp" alt="Визуализация панели заказов и чат-бота для производства" width="456" height="304" loading="lazy"><figcaption>Визуализация интерфейса</figcaption></figure>
+        <h3>Заказы на производстве</h3>
+        <p>Подключили чат-бота для приёма заявок, CRM-панель для заказов и интеграцию с 1С.</p>
+        <p class="case-result"><strong>Результат</strong> Менеджеры видят статус заказов в одной панели и тратят меньше времени на ручные операции.</p>
+      </article>
+    </div>
+  </section>
+</section>
+<div class="topics" aria-label="Направления">
+  <a href="#automation">Автоматизация</a><a href="#crm">CRM</a><a href="#ai">AI-ассистенты</a><a href="#bots">Чат-боты</a><a href="#custom">Разработка</a>
+</div>
+<section class="section" id="services">
+  <div class="section-heading"><h2>Что мы делаем<span>.</span></h2><p>Разбираемся, как работает ваша команда, и подбираем решение под её задачи.</p></div>
+  <div class="services">
+    <article class="card featured" id="automation">
+      <div class="card-visual" aria-hidden="true"><img src="assets/automation.webp" alt="" width="660" height="480" loading="lazy"></div>
+      <div><h3>Автоматизация</h3><p>Связываем сервисы и автоматизируем перенос данных, отчёты и уведомления.</p></div>
+    </article>
+    <article class="card turquoise" id="crm">
+      <div class="card-visual" aria-hidden="true"><img src="assets/database.webp" alt="" width="660" height="480" loading="lazy"></div>
+      <div><h3>CRM-системы</h3><p>Собираем заявки в одном месте, настраиваем воронки, задачи и отчёты.</p></div>
+    </article>
+    <article class="card" id="ai">
+      <div class="card-visual" aria-hidden="true"><img src="assets/assistant.webp" alt="" width="660" height="480" loading="lazy"></div>
+      <div><h3>AI-ассистенты</h3><p>Создаём помощников, которые ищут ответы в вашей базе знаний и готовят черновики.</p></div>
+    </article>
+    <article class="card" id="bots">
+      <div class="card-visual" aria-hidden="true"><img src="assets/chatbot.webp" alt="" width="660" height="480" loading="lazy"></div>
+      <div><h3>Чат-боты</h3><p>Принимают заявки, отвечают на частые вопросы и передают диалог менеджеру.</p></div>
+    </article>
+    <article class="card custom" id="custom">
+      <div class="card-visual" aria-hidden="true"><img src="assets/development.webp" alt="" width="660" height="480" loading="lazy"></div>
+      <div><h3>Разработка на заказ</h3><p>Проектируем внутренние инструменты, личные кабинеты и интеграции под ваши процессы.</p></div>
+    </article>
+  </div>
+</section>
+<section class="section process" id="process">
+  <div class="section-heading"><h2>Как работаем<span>.</span></h2></div>
+  <ol class="steps">
+    <li><span>01</span><h3>Разбираем задачу</h3><p>Смотрим, как устроен процесс сейчас, и определяем, что должно измениться.</p></li>
+    <li><span>02</span><h3>Проектируем решение</h3><p>Согласуем сценарии, интеграции и объём первой версии. Оцениваем сроки и бюджет.</p></li>
+    <li><span>03</span><h3>Разрабатываем и проверяем</h3><p>Показываем рабочую версию и вместе проверяем её на ваших сценариях.</p></li>
+    <li><span>04</span><h3>Запускаем</h3><p>Подключаем решение к вашим сервисам, передаём инструкции и знакомим команду с системой.</p></li>
+  </ol>
+</section>
+<section class="section faq" id="faq">
+  <div class="section-heading"><h2>Частые вопросы<span>.</span></h2></div>
+  <div>
+    <details><summary>Можно доработать нашу CRM?</summary><p>Да. Сначала проверим возможности вашей CRM, доступные интеграции и ограничения. Затем предложим, какие настройки или доработки закроют задачу.</p></details>
+    <details><summary>От чего зависят цена и сроки?</summary><p>От количества сценариев, подключаемых систем и состояния данных. После обсуждения задачи оценим объём первой версии и согласуем этапы.</p></details>
+    <details id="start"><summary>С чего начать, если пока есть только идея?</summary><p>Опишите, как работает процесс сейчас и где возникают сложности. Этого достаточно, чтобы обсудить возможные решения.</p></details>
+    <details><summary>Можно начать с одного процесса?</summary><p>Да. Например, можно настроить передачу заявок из одного канала в CRM или поручить боту ответы на частые вопросы. После запуска решим, какие сценарии стоит подключить дальше.</p></details>
+    <details><summary>Какие доступы понадобятся?</summary><p>Это зависит от задачи. Перед началом согласуем список сервисов и нужные права. Для тестирования можно использовать пробную среду или обезличенные данные.</p></details>
+  </div>
+</section>
+<section class="contact-panel" id="contact" aria-labelledby="contact-title">
+  <div>
+    <h2 id="contact-title">Обсудим<br>вашу задачу<span>?</span></h2>
+    <p>Расскажите, какой процесс хотите улучшить.</p>
+  </div>
+  <ul class="contact-list">
+    <li><a href="https://t.me/shmelek_XD"><strong>Telegram</strong><span>@shmelek_XD</span><i class="arrow" aria-hidden="true"></i></a></li>
+    <li class="max-contact">
+      <strong>MAX</strong><span id="max-number">+7 912 775 65 90</span>
+      <button type="button" class="copy-number" hidden aria-label="Скопировать номер для поиска в MAX">Копировать</button>
+    </li>
+    <li><a href="mailto:kurant15@mail.ru"><strong>Эл. почта</strong><span>kurant15@mail.ru</span><i class="arrow" aria-hidden="true"></i></a></li>
+    <li class="copy-feedback" role="status"></li>
+  </ul>
+</section>
+</main>
+<footer class="footer"><a class="brand" href="#top" aria-label="QDEX Agency — наверх"><img src="assets/logo.svg" alt="QDEX"><span>TECHNOLOGY<br>AGENCY</span></a><small>© QDEX Agency, 2026</small><a href="#top">Наверх ↑</a></footer>
+</div>
+</body>
+</html>
