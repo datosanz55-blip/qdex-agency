@@ -178,7 +178,6 @@ details p{margin:12px 20px 2px 0;color:var(--muted)}
   align-items:center;gap:10px;min-height:55px;padding:10px 0;border-bottom:1px solid #536163
 }
 .contact-list strong{font-size:14px}
-.contact-list .pool-link strong{grid-column:span 2}
 .contact-list span{font-size:14px;color:#d4dfde;overflow-wrap:anywhere}
 .contact-list a:hover strong{color:var(--cyan)}
 .copy-number{
