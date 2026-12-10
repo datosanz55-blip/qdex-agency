@@ -250,6 +250,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   background: #061324;
 }
 
+/* The mobile browser toolbar can change dvh during a swipe. */
+@media (max-width: 700px), (pointer: coarse) {
+  .stage { height: 100svh; }
+}
+
 .shot, .ambient, .studio, .room, .cinema, .typing, .controls {
   position: absolute;
   inset: 0;
@@ -532,6 +537,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     left: 50%;
     transform: translateX(-50%);
   }
+}
+
+@media (max-width: 700px), (pointer: coarse) {
+  .ambient { background: radial-gradient(ellipse at 50% 48%, #153b61, #061529 73%); }
+  .ambient::before { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
