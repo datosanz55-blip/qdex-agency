@@ -1,0 +1,936 @@
+@font-face {
+      font-family: Manrope;
+      src: url("manrope-cyr.woff2") format('woff2');
+      font-weight: 400 800;
+      font-display: swap;
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: Manrope;
+      src: url("manrope-latin.woff2") format('woff2');
+      font-weight: 400 800;
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    /* Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ */
+    @font-face {
+      font-family: Caveat;
+      src: url("caveat-cyr.woff2") format('woff2');
+      font-weight: 700;
+      font-display: swap;
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: Caveat;
+      src: url("caveat-latin.woff2") format('woff2');
+      font-weight: 700;
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F;
+    }
+    /* Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ */
+    :host {
+  display: block;
+  font-weight: 400;
+  line-height: normal;
+  color-scheme: dark;
+  background: #051220;
+  color: #eef9ff;
+  font-family: Manrope, system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.sequence { height: 252vh; height: 252svh; overflow-anchor: none; }
+.stage {
+  position: sticky;
+  top: 0;
+  isolation: isolate;
+  height: 100vh;
+  height: 100dvh;
+  overflow: clip;
+  background: #061324;
+}
+
+.shot, .ambient, .studio, .room, .cinema, .typing, .controls {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.shot, .studio { overflow: clip; }
+.ambient { background: #0a1d35; }
+.original {
+  position: absolute;
+  display: block;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 26%;
+}
+
+[data-ready] .original {
+  right: auto;
+  bottom: auto;
+  width: var(--original-width);
+  height: var(--original-height);
+}
+
+.studio, .cinema { visibility: hidden; }
+.studio { pointer-events: none; background: radial-gradient(ellipse at 50% 57%, #17486e, #061528 68%); }
+[data-view="laptop"] .studio, [data-live] .cinema { visibility: visible; }
+[data-view="laptop"] .shot { visibility: hidden; }
+[data-live] .original { visibility: hidden; }
+.cinema { display: block; pointer-events: none; }
+
+.room {
+  display: none;
+  height: 96%;
+  object-fit: cover;
+  object-position: center 84%;
+  filter: saturate(.83) brightness(.82);
+  mask-image: linear-gradient(#000 92%, transparent);
+}
+
+[data-live] .room { display: block; }
+[data-live] .final-plate { display: none; }
+.final-plate {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1600px;
+  height: 900px;
+  max-width: none;
+  transform-origin: 0 0;
+}
+
+.studio::after {
+  position: absolute;
+  content: '';
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 61%, transparent 36%, #0309118a 120%);
+}
+
+.typing {
+  z-index: 2;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  padding: clamp(20px, 5vw, 80px);
+  pointer-events: none;
+  opacity: 0;
+  background:
+    radial-gradient(ellipse at 19% 23%, #0c2e48, transparent 64%),
+    radial-gradient(ellipse at 85% 87%, #112c4b, transparent 58%),
+    #050b16;
+}
+
+.typing::before {
+  position: absolute;
+  content: '';
+  inset: 0;
+  background: radial-gradient(ellipse at 57% 65%, #64cefa28, transparent 63%);
+  opacity: var(--typing-glow, 0);
+}
+
+.typing-shell {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) 24px;
+  gap: clamp(10px, 1.8vh, 20px);
+  width: min(100%, 980px);
+  height: 82%;
+  min-height: 0;
+  max-height: 100%;
+  padding: clamp(15px, 2.9vw, 37px);
+  border: 1px solid #8cc9ed38;
+  border-radius: clamp(12px, 2vw, 22px);
+  background: linear-gradient(145deg, #10243be8, #070e1bea 78%);
+  box-shadow: 0 25px 90px #02061194, inset 0 1px #e7f7ff10;
+  transform: scale(calc(1 - .12 * var(--typing-exit, 0)));
+  filter: blur(calc(2px * var(--typing-exit, 0)));
+}
+
+.typing-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #b7cde0;
+  font: 800 13px/1.25 Manrope, system-ui, sans-serif;
+}
+
+.typing-label span {
+  width: 7px;
+  aspect-ratio: 1;
+  border-radius: 2px;
+  background: #79edff;
+  box-shadow: 0 0 17px #76d9ff7a;
+}
+.typing-label small { margin-left: auto; color: #8eacc8; font: inherit; }
+.typing-output {
+  color: #8feddb;
+  font: 650 clamp(10px, 1.5vw, 14px)/24px ui-monospace, monospace;
+  letter-spacing: .06em;
+  white-space: nowrap;
+}
+.typing-output span { margin-right: .65em; color: #7ad8fc; }
+
+.typing-viewport {
+  position: relative;
+  overflow: hidden;
+  mask-image: linear-gradient(#000 84%, transparent);
+}
+
+.typing-viewport[data-scrolled] { mask-image: linear-gradient(transparent, #000 8%, #000 84%, transparent); }
+.typing-viewport pre { margin: 0; padding-bottom: 24vh; }
+.typing-viewport code {
+  color: #dcedff;
+  font: 540 clamp(15px, 2.35vw, 31px)/1.44 ui-monospace, "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-variant-ligatures: none;
+}
+
+.typing-row { display: block; min-height: 1lh; }
+.typing-keyword { color: #d3b1ff; }
+.typing-name { color: #81defb; }
+.typing-string { color: #a1e7c2; }
+.typing-number { color: #ffda9d; }
+.typing-comment { color: #8ba7c4; }
+.typing-caret {
+  display: inline-block;
+  width: .075em;
+  height: 1em;
+  margin-left: .1em;
+  vertical-align: -.11em;
+  background: #8af0ff;
+  box-shadow: 0 0 14px #76d9ff71;
+  animation: typing-blink .84s step-end infinite;
+}
+
+@keyframes typing-blink { 50% { opacity: .14; } }
+.return-fade {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+.return-fade::before, .return-fade::after { position: absolute; content: ''; }
+.return-fade::before { inset: 0; background: #040a14; opacity: var(--darkness, 0); }
+.return-fade::after {
+  top: 50%;
+  left: 50%;
+  width: var(--light-width, 0%);
+  height: 1px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: linear-gradient(90deg, transparent, #85dfff 44%, #bdefff 50%, #85dfff 56%, transparent);
+  box-shadow: 0 0 24px 4px #2c82f368;
+  opacity: var(--screen-light, 0);
+}
+.controls {
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding: 0 16px max(clamp(22px, 4.1vh, 42px), calc(15px + env(safe-area-inset-bottom)));
+  pointer-events: none;
+  background: linear-gradient(0deg, #02091680, transparent 21%);
+}
+[data-view="laptop"] .controls { background: none; }
+
+.controls-group { position: relative; }
+.screen-hint {
+  position: absolute;
+  bottom: max(clamp(38px, 5.7vh, 58px), calc(23px + env(safe-area-inset-bottom)));
+  left: calc(50% + 84px);
+  margin: 0;
+  color: #b7cde0;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.travel, .motion, .download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 47px;
+  padding: 10px 17px;
+  border: 1px solid #daeeff4d;
+  border-radius: 999px;
+  background: #061222b8;
+  color: #f0fbff;
+  text-decoration: none;
+  font: 800 13px/1.3 Manrope, system-ui, sans-serif;
+  box-shadow: 0 8px 27px #02091359, inset 0 1px 0 #ffffff12;
+  backdrop-filter: blur(16px);
+  pointer-events: auto;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color .22s, border-color .22s;
+}
+
+:is(.travel, .motion, .download):is(:hover, :active) {
+  border-color: #b7eeff9c;
+  background: #142a40;
+}
+
+:is(button, a):focus-visible { outline: 2px solid #a7f4ff; outline-offset: 4px; }
+.travel { min-width: 137px; gap: 12px; }
+.motion { position: absolute; top: 0; left: calc(100% + 7px); width: 47px; height: 47px; padding: 0; }
+[data-view="laptop"] .motion, [data-typing] .motion { display: none; }
+.motion span { width: 9px; height: 11px; border-inline: 1.5px solid #a5eaff; }
+.motion[aria-pressed="true"] span {
+  width: 0;
+  height: 0;
+  margin-left: 2px;
+  border: 5px solid transparent;
+  border-right: 0;
+  border-left: 8px solid #a5eaff;
+}
+
+.travel-arrow {
+  display: block;
+  flex: none;
+  width: 14px;
+  height: 15px;
+  background: #9cecff;
+  clip-path: polygon(44% 4%, 56% 4%, 56% 73%, 82% 48%, 91% 57%, 50% 98%, 9% 57%, 18% 48%, 44% 73%);
+  transition: transform .24s;
+}
+
+.travel[data-return] .travel-arrow { transform: rotate(180deg); }
+
+.download {
+  position: absolute;
+  z-index: 4;
+  top: max(14px, env(safe-area-inset-top));
+  right: max(14px, env(safe-area-inset-right));
+  min-height: 40px;
+  font-size: 12px;
+}
+
+@media (max-aspect-ratio: 4/5) {
+  .ambient {
+    background: linear-gradient(180deg, #071b31df, #08204024 44%, #061324e8 93%),
+      var(--ambient-image, none) center / cover no-repeat,
+      #061529;
+  }
+  .ambient::before { position: absolute; content: ''; inset: 0; backdrop-filter: blur(38px) saturate(.87); }
+  .ambient::after {
+    position: absolute;
+    content: '';
+    inset: 0;
+    background: linear-gradient(180deg, #041223c4, #081f3655 47%, #061528e0 92%);
+  }
+  .original { object-fit: contain; }
+  [data-ready] .original { mask-image: linear-gradient(transparent, #000 8%, #000 92%, transparent); }
+  .room { height: 79%; mask-image: linear-gradient(#000 90%, transparent); }
+  .typing-shell { height: 86%; }
+  .typing-viewport code { font-size: clamp(12px, 3.75vw, 20px); }
+  .screen-hint {
+    bottom: calc(max(clamp(22px, 4.1vh, 42px), calc(15px + env(safe-area-inset-bottom))) + 56px);
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .travel, .travel-arrow, .motion, .download { transition: none; }
+}
+
+    .intro-credits {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  color: #69eaff;
+  pointer-events: none;
+}
+
+.intro-caption-list {
+  position: absolute;
+  right: clamp(24px, 7.4vw, 128px);
+  bottom: max(clamp(80px, 13.2vh, 136px), calc(69px + env(safe-area-inset-bottom)));
+  left: clamp(24px, 7.4vw, 128px);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: clamp(14px, 4.5vw, 72px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.intro-caption {
+  justify-self: start;
+  max-width: 100%;
+  font-family: Caveat, 'Segoe Print', cursive;
+  font-weight: 700;
+  line-height: .96;
+  text-shadow: 0 1px 3px #041422, 0 2px 6px #051524ba, 0 0 15px #05aad748;
+  transform: rotate(-4deg);
+}
+
+.intro-caption:last-child { justify-self: end; transform: rotate(3deg); }
+.intro-caption strong { display: block; font-size: clamp(25px, 3.8vw, 57px); font-weight: 700; }
+.intro-caption span { display: block; margin-top: 5px; font-size: clamp(20px, 2.4vw, 34px); }
+
+@media (max-aspect-ratio: 4/5) {
+  .intro-caption-list {
+    inset: min(calc(46.5% + 36.5vw + 26px), calc(100% - 150px)) 19px auto;
+    align-items: start;
+    gap: clamp(12px, 5vw, 26px);
+  }
+  .intro-caption { justify-self: center; transform: rotate(-3deg); }
+  .intro-caption:last-child { justify-self: center; transform: rotate(2deg); }
+  .intro-caption strong { font-size: clamp(21px, 7.3vw, 40px); }
+  .intro-caption span { margin-top: 3px; font-size: clamp(19px, 5.7vw, 27px); }
+}
+
+    .display-surface {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  background: #070f1c;
+  border-radius: 7px;
+  transform-origin: 0 0;
+  pointer-events: none;
+  contain: layout paint;
+  box-shadow: inset 0 0 1px #8ee8ff80;
+}
+
+.display-surface[data-interactive] { pointer-events: auto; }
+.site-scroll {
+  position: relative;
+  container-type: inline-size;
+  width: var(--site-width, 100%);
+  height: 100%;
+  margin-inline: auto;
+  overflow: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  scrollbar-width: thin;
+  scrollbar-color: #375871 #111d2b;
+  color: #eaf5fc;
+  background: #070f1c;
+}
+
+.site-scroll:focus-visible { outline: 2px solid #9deafa; outline-offset: -3px; }
+.site-scroll button { cursor: pointer; font-family: inherit; -webkit-tap-highlight-color: transparent; }
+.site-scroll button:focus-visible { outline: 2px solid #9deafa; outline-offset: 3px; }
+
+.site-bar, .site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-inline: clamp(16px, 4.5cqw, 55px);
+}
+
+.site-bar {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  min-height: 64px;
+  border-bottom: 1px solid #7bb8e32c;
+  background: #090f1bea;
+  backdrop-filter: blur(12px);
+}
+
+.site-bar nav { display: flex; align-items: center; gap: clamp(4px, 1.8cqw, 27px); }
+.site-wordmark {
+  display: inline-flex;
+  align-items: center;
+  min-height: 43px;
+  padding: 4px 0;
+  border: none;
+  background: transparent;
+}
+
+.site-wordmark span {
+  width: clamp(73px, 13.2cqw, 136px);
+  aspect-ratio: 793 / 214;
+  background: url('about-1.jpg') 52.98% 44.86% / 161.41% auto no-repeat;
+  mix-blend-mode: screen;
+}
+
+.site-footer .site-wordmark span {
+  width: clamp(85px, 14.8cqw, 148px);
+  aspect-ratio: 752 / 258;
+  background: url('about-2.jpg') 55.15% 47.95% / 136.17% auto no-repeat;
+}
+.site-nav {
+  min-height: 43px;
+  padding: 8px 8px;
+  border: 0;
+  background: transparent;
+  color: #a4bbcf;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.site-nav:is(:hover, [aria-current]) { color: #94eeff; }
+.site-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(19px, 4.5cqw, 58px);
+  min-height: clamp(275px, 41cqw, 445px);
+  padding: clamp(22px, 4.5cqw, 55px);
+  background: radial-gradient(ellipse at 86% 60%, #103655, transparent 70%);
+}
+
+.site-hero h2, .site-about h2, .site-cases h2 { margin: 0; font-weight: 800; letter-spacing: -.06em; }
+.site-hero h2 { font-size: clamp(27px, 5.55cqw, 67px); line-height: .98; }
+.site-hero h2 span { display: block; }
+.site-hero h2 span:last-child { color: #83edff; }
+.site-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 44px;
+  margin-top: 21px;
+  padding: 8px 14px;
+  border: 1px solid #94eaff;
+  border-radius: 8px;
+  color: #081b2a;
+  background: #a1edff;
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.site-action:hover { background: #cdf6ff; }
+.site-brand-art {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid #78daf44f;
+  border-radius: 14px;
+  background: #05080c;
+  box-shadow: 0 16px 38px #0108179e;
+}
+
+.site-brand-symbol {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.site-about, .site-cases {
+  padding: clamp(21px, 4.5cqw, 55px);
+  border-top: 1px solid #7bb8e32c;
+}
+
+.site-about { background: radial-gradient(ellipse at 14% 12%, #102740, transparent 57%); }
+.site-about h2, .site-cases h2 { margin-bottom: .35em; font-size: clamp(30px, 5.2cqw, 57px); line-height: 1.04; }
+
+.site-about p {
+  max-width: 62ch;
+  margin: 0 0 1em;
+  color: #b8cddd;
+  font-size: clamp(14px, 1.9cqw, 17px);
+  line-height: 1.63;
+}
+
+.site-about .site-lead { color: #e6f4fb; font-size: clamp(18px, 2.6cqw, 26px); line-height: 1.35; }
+.site-about-block { margin-block: clamp(23px, 4.3cqw, 49px); }
+.site-about h3 { margin: 0 0 13px; font-size: clamp(18px, 2.8cqw, 29px); line-height: 1.2; letter-spacing: -.035em; }
+.site-services {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-services li {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  padding: 10px 12px;
+  border: 1px solid #72c6e429;
+  border-radius: 8px;
+  background: #0e2235;
+  color: #d3e6f2;
+  font-size: clamp(13px, 1.85cqw, 16px);
+  line-height: 1.52;
+}
+
+.site-services li::before {
+  content: '';
+  flex: 0 0 4px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #6de8f8;
+  transform: translateY(-2px);
+}
+
+.site-about .site-goal {
+  padding: 12px 15px;
+  border-left: 2px solid #68e9ff;
+  border-radius: 0 8px 8px 0;
+  background: #103049;
+  color: #dff9ff;
+}
+
+.site-cases {
+  padding-top: clamp(20px, 3.2cqw, 40px);
+  background: radial-gradient(ellipse at 82% 0%, #142e44, transparent 66%);
+}
+
+.site-cases h2 { margin-bottom: 0; }
+.site-cases-note {
+  margin: clamp(24px, 3.6cqw, 40px) 0 0;
+  padding-top: 16px;
+  border-top: 1px solid #7bb8e32c;
+  color: #b8cddd;
+  font-size: clamp(14px, 1.65cqw, 16px);
+  line-height: 1.5;
+  text-align: center;
+}
+
+.site-case-group { margin-top: clamp(18px, 2.45cqw, 30px); }
+.site-case-group + .site-case-group { margin-top: clamp(26px, 3.8cqw, 44px); }
+.site-case-group h3 {
+  margin: 0 0 12px;
+  font-size: clamp(17px, 2.45cqw, 26px);
+  line-height: 1.2;
+  letter-spacing: -.025em;
+}
+
+.site-case-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(10px, 1.8cqw, 22px);
+}
+
+.site-case {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #6fa2c044;
+  border-radius: 12px;
+  background: #0c1928;
+  box-shadow: 0 8px 26px #0108113d;
+}
+
+.site-case-preview {
+  position: relative;
+  flex: none;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-bottom: 1px solid #6fa2c044;
+  background: #14283b;
+}
+
+.site-case-preview img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.site-case-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 7px;
+  padding: clamp(12px, 1.9cqw, 22px);
+}
+
+.site-case h4 {
+  margin: 0;
+  font-size: clamp(16px, 2.1cqw, 24px);
+  line-height: 1.16;
+  letter-spacing: -.025em;
+}
+
+.site-case p { margin: 0; color: #b8cddd; font-size: clamp(12px, 1.65cqw, 15px); line-height: 1.5; }
+.site-case-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 8px;
+  min-height: 36px;
+  margin-top: auto;
+  color: #9deafa;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  text-underline-offset: .24em;
+}
+
+.site-case-link:hover { color: #e0fbff; text-decoration: underline; }
+.site-case-link:focus-visible { outline: 2px solid #9deafa; outline-offset: 3px; border-radius: 3px; }
+.site-case-link::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  background: currentColor;
+  clip-path: polygon(20% 5%, 95% 5%, 95% 80%, 79% 80%, 79% 32%, 16% 95%, 5% 84%, 68% 21%, 20% 21%);
+}
+
+.site-case-system { --case-accent: #8cecdf; }
+.site-case-crm { --case-accent: #f6d280; }
+.site-case-stek { --case-accent: #c4b8ff; }
+.site-case-modules {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  gap: 5px;
+  min-height: 75px;
+  margin: 0;
+  padding: 10px clamp(10px, 1.65cqw, 20px);
+  border-bottom: 1px solid #6fa2c044;
+  background: linear-gradient(140deg, color-mix(in srgb, var(--case-accent) 15%, #0c1928), #0c1928 95%);
+  list-style: none;
+}
+
+.site-case-modules li {
+  padding: 5px 7px;
+  border: 1px solid color-mix(in srgb, var(--case-accent) 27%, transparent);
+  border-radius: 5px;
+  background: #0b1524b8;
+  color: #d9e8f4;
+  font-size: clamp(10px, 1.4cqw, 13px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.site-case .site-case-kind { color: var(--case-accent); font-weight: 800; }
+
+@container (max-width: 510px) {
+  .site-case-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+.site-footer { min-height: 72px; border-top: 1px solid #7bb8e32c; }
+
+@container (max-width: 590px) {
+  .site-bar { min-height: 54px; }
+  .site-hero { grid-template-columns: minmax(0, 1fr); align-content: center; }
+  .site-hero h2 { font-size: clamp(31px, 10.4cqw, 48px); }
+  .site-action { margin-top: 14px; }
+  .site-brand-art { max-height: 195px; }
+  .site-services { grid-template-columns: minmax(0, 1fr); }
+}
+
+
+.skip-intro {
+  position: absolute;
+  z-index: 4;
+  top: max(16px, env(safe-area-inset-top));
+  right: max(16px, env(safe-area-inset-right));
+  padding: 10px 15px;
+  border: 1px solid #a5eaff70;
+  border-radius: 999px;
+  background: #071829e8;
+  color: #eef9ff;
+  font: 700 13px Manrope, system-ui, sans-serif;
+  text-decoration: none;
+}
+.skip-intro:hover { border-color: #69eaff; }

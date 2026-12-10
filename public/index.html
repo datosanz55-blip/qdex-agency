@@ -9,9 +9,182 @@
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
+<script src="/assets/intro/intro.js" defer></script>
 </head>
 <body id="top">
-<div class="shell">
+<section id="qdex-intro" aria-label="Вступление QDEX">
+  <template shadowrootmode="open">
+    <link rel="stylesheet" href="/assets/intro/intro.css">
+<div class="sequence" id="sequence">
+    <section class="stage" id="stage" aria-labelledby="page-title">
+      <h2 class="visually-hidden" id="page-title">Команда QDEX и наши кейсы</h2>
+      <a class="skip-intro" href="#site-content">На сайт ↓</a>
+
+      <div class="shot" id="shot">
+        <div class="ambient" id="ambient" aria-hidden="true"></div>
+        <img class="original" id="original" src="/assets/intro/team.jpg" width="1280" height="720" alt="Два человека с ноутбуком на фоне светящегося логотипа Qdex" fetchpriority="high" draggable="false">
+      </div>
+      <div class="intro-credits" id="intro-credits">
+        <ul class="intro-caption-list" aria-label="Участники команды QDEX на фотографии">
+          <li class="intro-caption"><strong>Антон Куров</strong><span>SEO</span></li>
+          <li class="intro-caption"><strong>Александр Нацвлишвили</strong><span>STO</span></li>
+        </ul>
+      </div>
+
+      <div class="studio" id="studio" aria-hidden="true">
+        <img class="room" id="room" src="/assets/intro/room.webp" width="1600" height="900" alt="" draggable="false">
+        <img class="final-plate" src="/assets/intro/laptop.webp" width="1600" height="900" alt="" draggable="false">
+      </div>
+      <canvas class="cinema" id="cinema" aria-hidden="true"></canvas>
+      <img id="subject-mask" src="/assets/intro/subject-mask.png" alt="" hidden>
+
+      <div class="typing" id="typing" aria-hidden="true" hidden>
+        <div class="typing-shell">
+          <div class="typing-label"><span></span>scene.py <small>Python</small></div>
+          <div class="typing-viewport"><pre><code></code></pre></div>
+          <div class="typing-output" hidden><span aria-hidden="true">&gt;</span> BUILD · AUTOMATE · SCALE</div>
+        </div>
+      </div>
+
+      <div class="display-surface" id="display-surface" hidden inert>
+        <div class="site-scroll" id="site-scroll" role="region" aria-label="Сайт Qdex на экране ноутбука" tabindex="0">
+  <header class="site-bar">
+    <button class="site-wordmark" type="button" data-jump="site-home" aria-label="QDEX, в начало сайта"><span aria-hidden="true"></span></button>
+    <nav aria-label="Разделы сайта Qdex">
+      <button class="site-nav" type="button" data-jump="site-home" aria-current="location">Главная</button>
+      <button class="site-nav" type="button" data-jump="site-about">О нас</button>
+      <button class="site-nav" type="button" data-jump="site-cases">Кейсы</button>
+    </nav>
+  </header>
+
+  <section class="site-hero" id="site-home" aria-labelledby="site-title">
+    <div class="site-hero-copy">
+      <h2 id="site-title"><span>BUILD.</span> <span>AUTOMATE.</span> <span>SCALE.</span></h2>
+      <button class="site-action" type="button" data-jump="site-about">О нас <span aria-hidden="true">↓</span></button>
+    </div>
+    <div class="site-brand-art">
+      <img class="site-brand-symbol" src="/assets/intro/brand-symbol.jpg" width="1254" height="1254" alt="Фирменный знак QDEX">
+    </div>
+  </section>
+
+  <section class="site-about" id="site-about" aria-labelledby="about-title">
+    <h2 id="about-title">О нас</h2>
+    <p class="site-lead"><strong>QDEX — команда разработчиков, создающая цифровые решения для бизнеса.</strong></p>
+    <p>Мы объединяем технологии, искусственный интеллект и индивидуальный подход к разработке, чтобы помогать компаниям расти, сокращать расходы и повышать эффективность работы.</p>
+
+    <div class="site-about-block">
+      <h3>Чем мы занимаемся</h3>
+      <ul class="site-services">
+        <li>Разрабатываем сайты и мобильные приложения.</li>
+        <li>Создаём ИИ-агентов для звонков и переписок с клиентами.</li>
+        <li>Разрабатываем чат-ботов и автоматизируем бизнес-процессы.</li>
+        <li>Внедряем CRM-системы и интегрируем существующие сервисы.</li>
+        <li>Создаём личные кабинеты и внутренние корпоративные системы.</li>
+        <li>Разрабатываем индивидуальные IT-решения под задачи бизнеса.</li>
+      </ul>
+    </div>
+
+    <div class="site-about-block">
+      <h3>Что мы помогаем делать</h3>
+      <p>Помогаем бизнесу увеличивать продажи, снижать нагрузку на сотрудников, сокращать операционные расходы, улучшать клиентский сервис и масштабироваться с помощью современных технологий.</p>
+      <p>Мы погружаемся в задачи каждого клиента и сопровождаем проект на всех этапах — от идеи и проектирования до разработки, запуска и дальнейшей поддержки.</p>
+    </div>
+
+    <p class="site-goal"><strong>Наша цель — сделать технологии инструментом роста вашего бизнеса.</strong></p>
+    <p>Мы не просто пишем код. Мы создаём решения, которые приносят пользу.</p>
+  </section>
+
+  <section class="site-cases" id="site-cases" aria-labelledby="cases-title">
+    <h2 id="cases-title">Кейсы</h2>
+
+    <div class="site-case-group">
+      <h3>Сайты</h3>
+      <div class="site-case-grid">
+        <article class="site-case">
+          <div class="site-case-preview">
+            <img src="/assets/intro/shkrobots.webp" width="960" height="600" loading="lazy" decoding="async" alt="Главная страница ShkrobotS с мебелью в стиле лофт">
+          </div>
+          <div class="site-case-body">
+            <h4>ShkrobotS Loft Studio</h4>
+            <p>Каталог лофт-мебели на заказ и портфолио студии.</p>
+            <a class="site-case-link" href="https://shkrobotstudio.ru/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт ShkrobotS Loft Studio">Открыть сайт</a>
+          </div>
+        </article>
+
+        <article class="site-case">
+          <div class="site-case-preview">
+            <img src="/assets/intro/holst.webp" width="960" height="600" loading="lazy" decoding="async" alt="Главная страница клиники «Холст»">
+          </div>
+          <div class="site-case-body">
+            <h4>Клиника «Холст»</h4>
+            <p>Сайт клиники стоматологии и косметологии.</p>
+            <a class="site-case-link" href="https://holst-clinic.ru/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт клиники «Холст»">Открыть сайт</a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="site-case-group">
+      <h3>Внутренние системы</h3>
+      <div class="site-case-grid">
+        <article class="site-case site-case-system site-case-crm">
+          <ul class="site-case-modules" aria-label="Разделы CRM">
+            <li>Календарь</li>
+            <li>Клиенты</li>
+            <li>Обращения</li>
+          </ul>
+          <div class="site-case-body">
+            <p class="site-case-kind">CRM-система</p>
+            <h4>«Тёплый руль»</h4>
+            <p>История обслуживания автомобилей и быстрый поиск по клиентам и выполненным работам.</p>
+          </div>
+        </article>
+
+        <article class="site-case site-case-system site-case-stek">
+          <ul class="site-case-modules" aria-label="Разделы панели оператора">
+            <li>Заказы</li>
+            <li>Клиенты</li>
+            <li>Прайс</li>
+          </ul>
+          <div class="site-case-body">
+            <p class="site-case-kind">БОТ + Админ панель</p>
+            <h4>ООО «СТЭК»</h4>
+            <p>Бот принимает заявки из MAX, а оператор обрабатывает их в панели.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+    <p class="site-cases-note">Скоро здесь будут появляться новые кейсы.</p>
+  </section>
+
+  <footer class="site-footer">
+    <button class="site-wordmark" type="button" data-jump="site-home" aria-label="QDEX, в начало сайта"><span aria-hidden="true"></span></button>
+    <button class="site-nav" type="button" data-jump="site-home">Наверх <span aria-hidden="true">↑</span></button>
+  </footer>
+</div>
+
+      </div>
+      <div class="return-fade" id="return-fade" aria-hidden="true" hidden></div>
+
+      <div class="controls">
+        <div class="controls-group">
+          <button class="travel" id="travel" type="button" hidden>
+            <span id="travel-label">К ноутбуку</span>
+            <span class="travel-arrow" aria-hidden="true"></span>
+          </button>
+          <button class="motion" id="motion" type="button" aria-label="Пауза движения" aria-pressed="false" title="Пауза движения" hidden>
+            <span aria-hidden="true"></span>
+          </button>
+        </div>
+        <p class="screen-hint" id="screen-hint" hidden>Листайте сайт внутри экрана</p>
+      </div>
+      <p class="visually-hidden" id="scene-status" role="status"></p>
+
+    </section>
+  </div>
+  </template>
+</section>
+<div class="shell" id="site-content" tabindex="-1">
 <header class="header">
   <a class="brand" href="#top" aria-label="QDEX Agency — на главную"><img src="assets/logo.svg" alt="QDEX"><span>TECHNOLOGY<br>AGENCY</span></a>
   <nav aria-label="Навигация"><a href="#services">Услуги</a><a href="#cases">Кейсы</a><a href="#process">Как работаем</a><a href="#faq">Вопросы</a></nav>
